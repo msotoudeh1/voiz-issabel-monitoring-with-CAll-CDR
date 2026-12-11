@@ -2,7 +2,10 @@
 <img width="1356" height="810" alt="sshot-53" src="https://github.com/user-attachments/assets/baee9772-15a6-4fd3-94a3-1a13608a1322" />
 
 کنترل پنل مونیتوریگ به همراه مشاهده CDR مکالمات به همراه پخش مکالمات ضبط شده .
-بعد از نصب نسخه اصلی برنامه وارد پوشه NEW شده و فایل panel.fa.tpl را جایگزین فایل اصلی کرده و همچنین فایل index.php را جایگزین فایل index.php اصلی کنید . فایل play.php را نیر در کنار فایل index.php قرار دهید . 
+بعد از نصب نسخه اصلی برنامه ، به ایزابل خود ssh شده و به مسیر زیر رفته  : 
+/var/www/html/modules/control_panel/
+
+ پوشه NEW را از حالت فشرده خارج کرده  و فایل panel.fa.tpl را جایگزین فایل اصلی کنید و همچنین فایل index.php را جایگزین فایل index.php اصلی کرده و فایل play.php را نیر در کنار فایل index.php قرار دهید . 
 
 
 
